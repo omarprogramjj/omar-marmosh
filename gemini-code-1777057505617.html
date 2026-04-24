@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maram</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff;
+      color: #333;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff9ecb, #ffcce0);
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 48px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 20px;
+      opacity: 0.9;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .section-title {
+      color: #ff4fa3;
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .images-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      width: 100%;
+      margin-top: 40px;
+    }
+
+    .media {
+      width: 100%;
+      max-width: 650px;
+      opacity: 0;
+      transform: scale(0.8) translateY(50px);
+      transition: all 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .images-group .media {
+      flex: 1 1 calc(50% - 20px);
+      max-width: 420px;
+    }
+
+    .media.show {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+
+    video, .media img {
+      width: 100%;
+      border-radius: 30px;
+      box-shadow: 0 15px 35px rgba(255, 79, 163, 0.2);
+    }
+
+    /* تنسيق الرسالة الجديدة تحت الصور */
+    .personal-note {
+      background: #fff0f6;
+      border-right: 5px solid #ff4fa3;
+      padding: 25px;
+      margin-top: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      text-align: center;
+      width: 100%;
+      box-sizing: border-box;
+      animation: fadeInUp 1.5s ease-out;
+    }
+
+    .note-text {
+      font-size: 22px;
+      line-height: 1.8;
+      color: #444;
+      font-style: italic;
+      margin: 0;
+    }
+
+    .gift-container {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .ticket {
+      background: linear-gradient(135deg, #ff4fa3, #ff85be);
+      color: white;
+      padding: 20px 40px;
+      border-radius: 15px;
+      display: inline-block;
+      cursor: pointer;
+      font-size: 22px;
+      font-weight: bold;
+      box-shadow: 0 8px 20px rgba(255, 79, 163, 0.4);
+      transition: all 0.3s ease;
+      border: 2px dashed #fff;
+    }
+
+    .message-box {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: all 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+      background: #fff0f6;
+      border-right: 5px solid #ff4fa3;
+      margin-top: 20px;
+      border-radius: 15px;
+    }
+
+    .message-box.open {
+      max-height: 500px;
+      opacity: 1;
+      padding: 30px 20px;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      background-color: #ffe4f0;
+      text-align: center;
+      padding: 30px;
+      margin-top: 60px;
+      color: #ff4fa3;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Maram</h1>
+  <p>مرام الي قلبي اختارها ونفسي اجبلها دنيا ديه كلها لاجل ضحكتها بس</p>
+</header>
+
+<div class="container">
+  <section class="gallery">
+    <div class="media">
+      <video autoplay muted loop playsinline controls>
+        <source src="VID_20251218_230912_371.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="media">
+      <video autoplay muted loop playsinline controls>
+        <source src="download.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <div class="images-group">
+    <div class="media">
+      <img src="IMG20260214153351.jpg" alt="Couple Shoes">
+    </div>
+    <div class="media">
+      <img src="IMG20260214170923.jpg" alt="Holding Hands">
+    </div>
+    
+    <div class="personal-note">
+      <p class="note-text">
+        "كلمه بحبك قليله عليكي اوي عليكي والحاجه ديه برضو قليله ف حقك بس هعيش الباقي من عمري جمبك يارب اقدر اسعدك ومعلش لو كنت بتخانق معاكي كتير بس الله يعلم انا بحبك قد اي"
+      </p>
+    </div>
+  </div>
+
+  <div class="gift-container">
+    <div class="ticket" onclick="toggleMessage()">
+      دوسي هنا بحبك 💌
+    </div>
+    <div id="msgBox" class="message-box">
+      <p style="font-size: 20px; line-height: 1.8;">
+        "من أول انهارده هتغير ف حاجات كتير عشان انتي مراتي انا وربنا ل اتجوزك يبنتي فكك من كلام انا هعمل عشانك انتي يمرام هاا كل حاجه ومفيش حاجه اسمها نصيب زي م قولتلك نصيبنا اننا اتقابلنا باقي عليا بحبك ي اكتر حد حبيته من قلبي"
+      </p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 - صُنع بكل حب</p>
+</footer>
+
+<script>
+  function toggleMessage() {
+    document.getElementById('msgBox').classList.toggle('open');
+  }
+
+  const items = document.querySelectorAll('.media');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.3 });
+
+  items.forEach(item => observer.observe(item));
+</script>
+</body>
+</html>
